@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <p class="label">// security tool</p>
+        <h1>Password<br>Checker</h1>
+        <p class="subtitle">Test how strong your password really is.</p>
+
+        <div class="input-wrap">
+            <input type="password" id="passwordInput" placeholder="Enter your password..." autocomplete="off">
+            <button class="toggle-btn" onclick="toggleVisibility()" id="toggleBtn">👁</button>
+        </div>
+
+        <div class="strength-bar-wrap">
+            <div class="bar" id="b1"></div>
+            <div class="bar" id="b2"></div>
+            <div class="bar" id="b3"></div>
+            <div class="bar" id="b4"></div>
+        </div>
+
+        <div class="strength-label" id="strengthLabel" style="color: var(--muted)">— waiting for input</div>
+
+        <div class="checks">
+            <div class="check-item" id="c-length">
+                <div class="check-dot"></div>8+ characters</div>
+            <div class="check-item" id="c-upper">
+                <div class="check-dot"></div>Uppercase</div>
+            <div class="check-item" id="c-lower">
+                <div class="check-dot"></div>Lowercase</div>
+            <div class="check-item" id="c-number">
+                <div class="check-dot"></div>Numbers</div>
+            <div class="check-item" id="c-special">
+                <div class="check-dot"></div>Symbols</div>
+            <div class="check-item" id="c-long">
+                <div class="check-dot"></div>12+ length</div>
+        </div>
+
+        <div class="score-display">
+            <div class="score-num" id="scoreNum" style="color: var(--muted)">0</div>
+            <div class="score-text">strength score / 100</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
